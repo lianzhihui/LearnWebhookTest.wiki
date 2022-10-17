@@ -1,1 +1,1 @@
-My second page
+This is my second page.
